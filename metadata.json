@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Mobile-ready meeting recorder that listens from your microphone and transcribes conversations into structured, searchable text notes automatically.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
